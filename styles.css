@@ -76,6 +76,7 @@ button { font: inherit; }
 .hero::after { content: ''; position: absolute; width: 500px; height: 500px; right: -200px; bottom: -250px; z-index: -1; border-radius: 50%; background: rgba(53, 212, 255, .2); filter: blur(90px); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 380px); gap: 84px; align-items: center; }
 .hero-grid--clean { grid-template-columns: minmax(0, 760px); }
+.hero-grid--clean .hero-copy { max-width: 650px; }
 .hero-copy { max-width: 720px; transform: translateY(-22px); }
 .hero-copy .lede { color: #eaf7ff; font-size: 1.13rem; text-shadow: 0 2px 14px rgba(0, 0, 0, .48); }
 .hero-copy .lede { max-width: 570px; line-height: 1.55; }
@@ -248,7 +249,7 @@ button { font: inherit; }
   .brand img { width: 40px; height: 40px; }
   .brand-text strong { font-size: .88rem; }
   .brand-text span { font-size: .47rem; }
-  .hero { min-height: 700px; padding: 144px 0 58px; }
+  .hero { min-height: 700px; padding: 144px 0 92px; }
   .hero::before { background-image: linear-gradient(180deg, rgba(3,10,24,.30) 0%, rgba(3,10,24,.56) 70%, rgba(3,10,24,.86) 100%), url('/assets/original/climatec-original-interior.webp'); background-position: center; filter: saturate(.62) contrast(1.04) brightness(1.06); }
   .display { font-size: clamp(3rem, 14vw, 4.3rem); }
   .hero-copy .lede { font-size: .96rem; }
