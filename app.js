@@ -5,7 +5,7 @@ const waLink = (message = 'Olá! Vim pelo site da Climatec e gostaria de solicit
 
 const assets = {
   logo: '/assets/climatec-logo-round.png',
-  logoTransparent: '/assets/climatec-logo-transparent.png',
+  logoTransparent: '/assets/climatec-logo-round.png',
   desktopHero: '/assets/original/climatec-original-interior.webp',
   gallery: {
     roof: '/assets/gallery/instalacao-telhado.jpg',
