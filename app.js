@@ -87,7 +87,14 @@ function gallery() {
 }
 
 function mediaBlock() {
-  return `<div class="media-feature"><div class="media-copy"><span class="eyebrow">Por dentro do trabalho</span><h2>Clima bom é resultado de cuidado técnico.</h2><p>Reunimos alguns registros compartilhados pela Climatec para você conhecer melhor os tipos de equipamentos e ambientes que atendemos.</p><a class="btn btn--ghost" href="/contato/">Falar sobre meu ambiente</a></div><div class="media-video"><video controls preload="metadata" poster="${assets.gallery.roof}" aria-label="Vídeo com registros de serviços da Climatec"><source src="/assets/climatec-video.mp4" type="video/mp4">Seu navegador não suporta vídeo.</video><span class="video-caption">Registros Climatec — instalação e climatização</span></div></div>`;
+  const items = [
+    [assets.gallery.roof, 'Instalação em cobertura', 'Climatização'],
+    [assets.gallery.industrial, 'Equipamento industrial', 'Refrigeração'],
+    [assets.gallery.residential, 'Climatizador residencial', 'Conforto térmico'],
+    [assets.gallery.exhaust, 'Sistema de exaustão', 'Ventilação'],
+    [assets.gallery.ventilation, 'Ambiente comercial', 'Projeto técnico']
+  ];
+  return `<div class="media-feature media-feature--carousel"><div class="media-copy"><span class="eyebrow">Por dentro do trabalho</span><h2>Clima bom é resultado de cuidado técnico.</h2><p>Recortes reais dos serviços e equipamentos compartilhados pela Climatec. Deslize para conhecer diferentes ambientes atendidos.</p><a class="btn btn--ghost" href="/contato/">Falar sobre meu ambiente</a></div><div class="media-carousel" aria-label="Carrossel de registros Climatec — instalação e climatização"><div class="carousel-topline"><span>Registros Climatec — instalação e climatização</span><div class="carousel-controls"><button type="button" class="carousel-btn" data-carousel-dir="-1" aria-label="Registro anterior">Anterior</button><button type="button" class="carousel-btn" data-carousel-dir="1" aria-label="Próximo registro">Próximo</button></div></div><div class="carousel-track" data-carousel-track>${items.map(([src, title, label]) => `<figure class="carousel-card"><img src="${src}" alt="${title}" loading="lazy"><figcaption><strong>${title}</strong><span>${label}</span></figcaption></figure>`).join('')}</div></div></div>`;
 }
 
 function homePage() {
@@ -121,6 +128,8 @@ function boot() {
   window.addEventListener('scroll', () => siteHeader.classList.toggle('is-scrolled', window.scrollY > 18), { passive: true });
   const toggle = document.querySelector('.menu-toggle');
   toggle?.addEventListener('click', () => { const open = siteHeader.classList.toggle('menu-open'); toggle.setAttribute('aria-expanded', String(open)); toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu'); });
+  const carousel = document.querySelector('[data-carousel-track]');
+  document.querySelectorAll('[data-carousel-dir]').forEach(button => button.addEventListener('click', () => { const amount = carousel?.clientWidth ? carousel.clientWidth * .78 : 300; carousel?.scrollBy({ left: amount * Number(button.dataset.carouselDir), behavior: 'smooth' }); }));
   const loader = document.querySelector('#site-loader');
   const progress = document.querySelector('#loader-progress');
   const percent = document.querySelector('#loader-percent');
