@@ -28,8 +28,9 @@ button { font: inherit; }
 .site-loader.is-complete { opacity: 0; visibility: hidden; }
 .loader-shade { position: absolute; inset: 0; background: radial-gradient(circle at 72% 55%, rgba(53,212,255,.14), transparent 28%); }
 .loader-content { position: relative; z-index: 1; width: min(calc(100% - 54px), 390px); text-align: center; }
-.loader-content img { display: block; width: 135px; height: 80px; margin: 0 auto; object-fit: contain; image-rendering: auto; filter: drop-shadow(0 16px 25px rgba(0,0,0,.32)); animation: loader-pulse 2.2s ease-in-out infinite; }
-.loader-kicker { display: block; margin-top: 24px; color: var(--cyan); font-size: .61rem; font-weight: 800; letter-spacing: .16em; }
+.loader-wordmark { color: #fff; font-family: var(--serif); font-size: clamp(3.4rem, 10vw, 5.3rem); font-style: italic; font-weight: 500; letter-spacing: -.075em; line-height: .95; text-shadow: 0 14px 34px rgba(0,0,0,.42); animation: loader-pulse 2.2s ease-in-out infinite; }
+.loader-wordmark::after { content: ''; display: block; width: 54px; height: 2px; margin: 17px auto 0; border-radius: 999px; background: linear-gradient(90deg, transparent, var(--cyan), transparent); box-shadow: 0 0 18px rgba(155,220,245,.7); }
+.loader-kicker { display: block; margin-top: 19px; color: var(--cyan); font-size: .61rem; font-weight: 800; letter-spacing: .16em; }
 .loader-track { height: 3px; margin-top: 42px; overflow: hidden; border-radius: 999px; background: rgba(255,255,255,.16); }
 .loader-track span { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--cyan), #d7fbff); box-shadow: 0 0 18px var(--cyan); transition: width .1s ease; }
 .loader-meta { display: flex; justify-content: space-between; gap: 20px; margin-top: 12px; color: rgba(255,255,255,.58); font-size: .7rem; }

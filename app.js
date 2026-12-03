@@ -129,7 +129,7 @@ function contactPage() {
 function boot() {
   document.title = isHome ? 'Climatec | Climatização e Refrigeração em Araxá' : service ? `${service.title} | Climatec` : 'Contato | Climatec';
   const content = isHome ? homePage() : service ? servicePage() : contactPage();
-  document.querySelector('#site').innerHTML = `<div class="site-loader" id="site-loader" role="status" aria-label="Abrindo o site Climatec"><div class="loader-shade"></div><div class="loader-content"><img class="loader-logo-transparent" src="${assets.logoTransparent}" alt="Logo Climatec sem fundo" /><span class="loader-kicker">CLIMATEC — CLIMATIZAÇÃO & REFRIGERAÇÃO</span><div class="loader-track"><span id="loader-progress"></span></div><div class="loader-meta"><span>Preparando seu ambiente</span><strong id="loader-percent">0%</strong></div></div></div>${header()}${content}${footer()}${floatingWhatsapp()}`;
+  document.querySelector('#site').innerHTML = `<div class="site-loader" id="site-loader" role="status" aria-label="Abrindo o site Climatec"><div class="loader-shade"></div><div class="loader-content"><div class="loader-wordmark" aria-label="Climatec">Climatec</div><span class="loader-kicker">CLIMATIZAÇÃO & REFRIGERAÇÃO</span><div class="loader-track"><span id="loader-progress"></span></div><div class="loader-meta"><span>Preparando seu ambiente</span><strong id="loader-percent">0%</strong></div></div></div>${header()}${content}${footer()}${floatingWhatsapp()}`;
   const siteHeader = document.querySelector('#site-header');
   window.addEventListener('scroll', () => siteHeader.classList.toggle('is-scrolled', window.scrollY > 18), { passive: true });
   const toggle = document.querySelector('.menu-toggle');
