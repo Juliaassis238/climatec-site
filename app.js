@@ -2,7 +2,7 @@ const WA = '5534999045980';
 const waLink = (message = 'Olá! Vim pelo site da Climatec e gostaria de solicitar um orçamento.') => `https://wa.me/${WA}?text=${encodeURIComponent(message)}`;
 
 const assets = {
-  logo: '/assets/climatec-logo.png',
+  logo: '/assets/climatec-logo-round.png',
   logoTransparent: '/manus-storage/public/async-images/Fb8QO9muVmL9zEZ1JRgN90/image-1.webp',
   desktopHero: '/manus-storage/public/async-images/SLUG6TBKync4uZWkYpaphF/image-1.webp',
   gallery: {
