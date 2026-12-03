@@ -19,28 +19,28 @@ const services = {
     title: 'Climatização sob medida',
     short: 'Ambientes mais confortáveis, eficientes e prontos para a rotina.',
     description: 'Pensamos a climatização para o tamanho, o uso e o desempenho que cada ambiente realmente precisa. Ajudamos você a escolher, instalar e manter o equipamento certo.',
-    image: assets.gallery.roof,
+    image: '/manus-storage/public/async-images/XWCURyB86XpLNXguFGMeUL/image-1.webp',
     bullets: ['Climatizadores residenciais e comerciais', 'Dimensionamento conforme o ambiente', 'Instalação com acabamento cuidadoso', 'Peças e materiais para manutenção', 'Orientação de uso e conservação', 'Atendimento em Araxá e região']
   },
   'ar-condicionado': {
     title: 'Ar-condicionado com instalação impecável',
     short: 'Venda, instalação, limpeza, manutenção e recarga de gás.',
     description: 'Do primeiro equipamento à manutenção preventiva, cuidamos do seu ar-condicionado para entregar conforto, funcionamento estável e mais vida útil ao sistema.',
-    image: assets.gallery.residential,
+    image: '/manus-storage/public/async-images/XWCURyB86XpLNXguFGMeUL/image-2.webp',
     bullets: ['Instalação de aparelhos split', 'Limpeza técnica e higienização', 'Manutenção preventiva e corretiva', 'Recarga de gás refrigerante', 'Diagnóstico de falhas', 'Venda de materiais de instalação']
   },
   refrigeracao: {
     title: 'Refrigeração para operação contínua',
     short: 'Manutenção e reparo para equipamentos comerciais e residenciais.',
     description: 'Quando a temperatura precisa ser confiável, cada detalhe importa. Atuamos na manutenção de equipamentos de refrigeração com olhar técnico e resposta objetiva.',
-    image: assets.gallery.industrial,
+    image: '/manus-storage/public/async-images/XWCURyB86XpLNXguFGMeUL/image-3.webp',
     bullets: ['Câmaras frias', 'Chopeiras e cervejeiras', 'Freezers e expositores', 'Máquinas de sorvete e refrigerante', 'Tanques de leite', 'Manutenção e reparos sob avaliação']
   },
   eletrica: {
     title: 'Elétrica residencial com segurança',
     short: 'Serviços elétricos complementares para instalações mais completas.',
     description: 'A parte elétrica é essencial para o desempenho e a segurança de qualquer equipamento. Unimos climatização, refrigeração e elétrica residencial para simplificar sua obra ou manutenção.',
-    image: assets.gallery.ventilation,
+    image: '/manus-storage/public/async-images/XWCURyB86XpLNXguFGMeUL/image-4.webp',
     bullets: ['Adequações para equipamentos', 'Instalação de pontos e circuitos', 'Organização e revisão de conexões', 'Apoio em instalações residenciais', 'Integração com ar-condicionado', 'Avaliação técnica antes do serviço']
   }
 };
