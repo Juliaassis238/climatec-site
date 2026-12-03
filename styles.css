@@ -249,7 +249,7 @@ button { font: inherit; }
   .brand img { width: 40px; height: 40px; }
   .brand-text strong { font-size: .88rem; }
   .brand-text span { font-size: .47rem; }
-  .hero { min-height: 700px; padding: 144px 0 92px; }
+  .hero { min-height: 700px; padding: 144px 0 128px; }
   .hero::before { background-image: linear-gradient(180deg, rgba(3,10,24,.30) 0%, rgba(3,10,24,.56) 70%, rgba(3,10,24,.86) 100%), url('/assets/original/climatec-original-interior.webp'); background-position: center; filter: saturate(.62) contrast(1.04) brightness(1.06); }
   .display { font-size: clamp(3rem, 14vw, 4.3rem); }
   .hero-copy .lede { font-size: .96rem; }
