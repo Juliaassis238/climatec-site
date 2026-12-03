@@ -187,6 +187,9 @@ button { font: inherit; }
 .page-hero::after { content: ''; position: absolute; inset: auto 0 0; height: 120px; z-index: -1; background: linear-gradient(transparent, var(--navy-950)); }
 .page-hero h1 { max-width: 720px; margin: 15px 0 18px; font-family: var(--serif); font-weight: 500; font-size: clamp(3rem, 7vw, 6rem); line-height: .92; letter-spacing: -.06em; }
 .breadcrumb { color: var(--muted); font-size: .74rem; }
+.back-home { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 18px; color: rgba(255,255,255,.82); font-size: .78rem; letter-spacing: .04em; transition: color .2s, transform .2s; }
+.back-home span { color: var(--cyan); font-size: 1.25rem; line-height: .7; }
+.back-home:hover { color: var(--cyan); transform: translateX(-3px); }
 .detail-layout { display: grid; grid-template-columns: 1.2fr .8fr; gap: 85px; align-items: start; }
 .detail-copy h2 { margin: 0 0 22px; font-family: var(--serif); font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1; letter-spacing: -.04em; font-weight: 500; }
 .detail-copy p { color: var(--muted); max-width: 700px; }
